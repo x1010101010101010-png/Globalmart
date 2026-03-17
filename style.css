@@ -1,0 +1,4 @@
+body { font-family: Arial; margin:0; }
+header { background:#6f3ff5; color:white; padding:15px; display:flex; justify-content:space-between;}
+.products { display:flex; padding:20px; }
+.card { background:white; padding:15px; border-radius:10px; }
